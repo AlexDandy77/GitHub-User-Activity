@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: gh-activity
+Version: 0.1.0
+Requires-Python: >=3.10
+Requires-Dist: typer[all]
+Requires-Dist: httpx
+Requires-Dist: rich
+Requires-Dist: python-dateutil
+Requires-Dist: requests-cache

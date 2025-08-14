@@ -1,0 +1,5 @@
+typer[all]
+httpx
+rich
+python-dateutil
+requests-cache
